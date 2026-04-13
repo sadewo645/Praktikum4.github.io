@@ -1,0 +1,25 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  @apply bg-gradient-to-b from-mist to-white text-slate-800 antialiased;
+}
+
+.table-scroll::-webkit-scrollbar {
+  height: 8px;
+  width: 8px;
+}
+
+.table-scroll::-webkit-scrollbar-track {
+  background: #e7efe9;
+}
+
+.table-scroll::-webkit-scrollbar-thumb {
+  background: #95d5b2;
+  border-radius: 9999px;
+}
